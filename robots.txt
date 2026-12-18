@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://myselfysew.github.io/georgik/sitemap.xml
